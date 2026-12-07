@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-07T10:11:23.916Z",
+  "items": {
+    "problem:10": {
+      "kind": "problem",
+      "id": "10",
+      "title": "Calculate Covariance Matrix",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/10",
+      "path": "problems/0010-calculate-covariance-matrix",
+      "first_solved_at": "2026-12-07T10:11:17.080Z",
+      "last_pushed_at": "2026-12-07T10:11:17.080Z",
+      "language": "python",
+      "lines": 26
+    }
+  }
+}
