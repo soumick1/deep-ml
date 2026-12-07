@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**3** solved · 3 problems · 0 labs · 0 math · 0 intuition
+**4** solved · 4 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Calculate Covariance Matrix](https://www.deep-ml.com/problems/10) | easy | 2026-12-07 | [solution](problems/0010-calculate-covariance-matrix) |
 | [Implement the Softsign Activation Function](https://www.deep-ml.com/problems/100) | easy | 2026-12-07 | [solution](problems/0100-implement-the-softsign-activation-function) |
+| [Reshape Matrix](https://www.deep-ml.com/problems/3) | easy | 2026-12-07 | [solution](problems/0003-reshape-matrix) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-12-07 | [solution](problems/0002-transpose-of-a-matrix) |
 
 ---
